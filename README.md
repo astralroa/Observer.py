@@ -1,0 +1,1 @@
+Observer.py is a python program that is built to monitor cameras either from web sources or from the physical device that the program is being ran on. either way it detects any motion and movement on the recording in live and alerts the needed people of platforms.
